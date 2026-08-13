@@ -115,6 +115,6 @@ LEARNING.md        concept-by-concept explanation (interview prep)
 
 License: MIT (code). Dataset: CC-BY-4.0 (Google).
 
-## Author
+## Contributor
 
 **Priyadeep Jaiswal** — model design, training pipeline, evaluation, deployment, and documentation · [@priyadeepjaiswal9c](https://github.com/priyadeepjaiswal9c)
